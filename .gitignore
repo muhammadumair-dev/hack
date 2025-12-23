@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+.python-version
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
+public/
+docs/
+.docusaurus/
+.next/
+.nuxt/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.svelte-kit/
+.svelte-kit-tmp/
+
+# Environment variables
+.env*
+!.env.example
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vs/
+.settings/
+.project
+.pydevproject
+*.tmproj
+*.swm
+nbproject/
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.hypothesis/
+.tox/
+.coverage.*
+
+# Database
+*.db
+*.db-journal
+.sqlite
+.sqlite3
+
+# Docker
+.dockerenv
+.dockerinit
+
+# Sensitive
+secrets/
+credentials.json
+config.json
+private.key
+*.pem
+*.crt
+*.cert
+*.key

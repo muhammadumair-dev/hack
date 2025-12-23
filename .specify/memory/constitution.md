@@ -1,55 +1,32 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI-First Design Philosophy
+All robot systems must be designed with AI integration as the primary consideration; Hardware and software architectures must facilitate seamless AI interaction; Every component should support learning, adaptation, and autonomous decision-making capabilities.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Modular Architecture
+Each subsystem must be independently developable, testable, and deployable; Clear interfaces between robot components (sensors, actuators, control systems) with well-defined contracts; Support for hardware and software interchangeability to accommodate evolving technologies.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Simulation-First Development (NON-NEGOTIABLE)
+All algorithms and behaviors must be validated in simulation before physical deployment; Simulation environments must accurately reflect real-world physics and sensor characteristics; Continuous integration pipeline includes simulation-based testing for all robot capabilities.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Safety-By-Design
+Safety mechanisms must be implemented at multiple layers (hardware, firmware, software); Fail-safe states and graceful degradation strategies required for all critical systems; Comprehensive testing of safety protocols including edge cases and failure scenarios.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Real-Time Performance
+All control systems must meet strict timing requirements for stable robot operation; Deterministic execution paths for critical control loops; Latency-sensitive operations must be isolated and optimized for predictable performance.
 
-### [PRINCIPLE_6_NAME]
+### VI. Open-Source Foundation
+Leverage and contribute to established open-source robotics frameworks (ROS 2, Gazebo, MoveIt); Maintain transparency in algorithm implementations and system designs; Encourage community collaboration and knowledge sharing.
 
+## Technical Constraints
+All development must adhere to resource-efficient practices to accommodate embedded systems limitations; Infrastructure costs must remain within free-tier limits for accessibility; GPU-intensive operations should be avoided or minimized; Code must be deployable on standard cloud platforms with minimal configuration.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Feature development follows test-driven approach with simulation-based validation; Code reviews must verify compliance with safety and performance requirements; Documentation must include both technical specifications and user guides; All changes must pass comprehensive simulation test suites before merging.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all project decisions and supersedes individual preferences; Amendments require explicit justification and team consensus; All pull requests must demonstrate compliance with constitutional principles; Regular audits ensure continued adherence to established standards.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-22 | **Last Amended**: 2025-12-22

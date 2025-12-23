@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-3h11v3zm0-4H4v-3h11v3zm5 4h-4V8l4-4v14z"/>
+  <circle cx="16" cy="10" r="1.5" fill="currentColor" opacity="0.8"/>
+  <circle cx="16" cy="14" r="1.5" fill="currentColor" opacity="0.8"/>
+</svg>

@@ -1,0 +1,21 @@
+// Health check endpoint for frontend
+// This would typically be implemented as a static file or server-side check
+
+// For Docusaurus/Gatsby sites, health is typically checked through:
+// 1. Static asset availability
+// 2. API connectivity (if applicable)
+// 3. Basic page rendering
+
+// This file would be served as /health.json or similar for monitoring tools
+{
+  "status": "healthy",
+  "timestamp": "2025-12-23T16:30:00.000Z",
+  "version": "1.0.0",
+  "services": {
+    "frontend": {
+      "status": "operational",
+      "assets": "available",
+      "api_connection": "pending" // Frontend would check API connectivity
+    }
+  }
+}

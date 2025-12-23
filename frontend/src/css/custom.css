@@ -1,0 +1,623 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #2563eb;
+  --ifm-color-primary-dark: #1d4ed8;
+  --ifm-color-primary-darker: #1e40af;
+  --ifm-color-primary-darkest: #1e3a8a;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(37, 99, 235, 0.1);
+
+  /* Additional colors for textbook */
+  --textbook-bg: #f8fafc;
+  --textbook-text: #1e293b;
+  --textbook-accent: #0ea5e9;
+  --textbook-border: #e2e8f0;
+
+  /* Hero section specific colors */
+  --hero-bg: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  --hero-bg-dark: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+  --hero-text: #1e293b;
+  --hero-text-dark: #f8fafc;
+  --hero-accent: #0ea5e9;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #3b82f6;
+  --ifm-color-primary-dark: #2563eb;
+  --ifm-color-primary-darker: #1d4ed8;
+  --ifm-color-primary-darkest: #1e40af;
+  --ifm-color-primary-light: #60a5fa;
+  --ifm-color-primary-lighter: #93c5fd;
+  --ifm-color-primary-lightest: #bfdbfe;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  /* Dark mode specific colors */
+  --textbook-bg: #0f172a;
+  --textbook-text: #e2e8f0;
+  --textbook-accent: #38bdf8;
+  --textbook-border: #334155;
+
+  /* Dark mode hero colors */
+  --hero-bg: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+  --hero-bg-dark: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+  --hero-text: #f8fafc;
+  --hero-text-dark: #f8fafc;
+  --hero-accent: #38bdf8;
+}
+
+/* Custom styles for textbook */
+.textbook-content {
+  background-color: var(--textbook-bg);
+  color: var(--textbook-text);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--textbook-border);
+}
+
+/* Enhanced typography for textbook */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.markdown h1 {
+  border-bottom: 2px solid var(--ifm-color-primary);
+  padding-bottom: 0.5rem;
+}
+
+.markdown h2 {
+  border-bottom: 1px solid var(--textbook-border);
+  padding-bottom: 0.3rem;
+}
+
+.markdown p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.markdown blockquote {
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: rgba(37, 99, 235, 0.05);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+/* Enhanced list styling */
+.markdown ul,
+.markdown ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.markdown li {
+  margin-bottom: 0.5rem;
+}
+
+/* Better code block styling */
+.markdown code {
+  background-color: rgba(37, 99, 235, 0.1);
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+
+.markdown pre {
+  background-color: var(--ifm-color-emphasis-100) !important;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+/* Enhanced table styling */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.75rem;
+  border: 1px solid var(--textbook-border);
+  text-align: left;
+}
+
+.markdown table th {
+  background-color: rgba(37, 99, 235, 0.1);
+  font-weight: 600;
+}
+
+/* Enhanced AI Assistant container styling */
+.ai-assistant-container {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Better sidebar styling */
+.menu {
+  font-size: 0.9rem;
+}
+
+/* Enhanced navigation */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.75rem 0;
+}
+
+[data-theme='dark'] .navbar {
+  background-color: rgba(15, 23, 42, 0.95);
+}
+
+.navbar__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.navbar__item,
+.navbar__link {
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.navbar__brand {
+  font-weight: 700;
+}
+
+.navbar__toggle {
+  margin-right: 1rem;
+}
+
+/* Search bar styling */
+.navbar__search {
+  padding-left: 1rem;
+}
+
+/* Dropdown menu styling */
+.dropdown__menu {
+  background-color: white;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 0.5rem 0;
+  min-width: 200px;
+}
+
+[data-theme='dark'] .dropdown__menu {
+  background-color: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.dropdown__link {
+  color: var(--ifm-font-color-base);
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease;
+}
+
+.dropdown__link:hover {
+  background-color: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .dropdown__link:hover {
+  background-color: var(--ifm-color-emphasis-200);
+}
+
+/* Footer styling */
+.footer {
+  background: linear-gradient(135deg, #1e3a8a 0%, #0c4a6e 100%);
+  color: white;
+  padding: 4rem 0 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--ifm-color-primary-lighter), transparent);
+}
+
+[data-theme='dark'] .footer {
+  background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+}
+
+.footer__title {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.footer__title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--ifm-color-primary-lighter);
+  border-radius: 2px;
+}
+
+.footer__link-item {
+  color: rgba(255, 255, 255, 0.85);
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+  display: block;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.footer__link-item::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--ifm-color-primary-lighter);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.footer__link-item:hover::before {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+.footer__link-item:hover {
+  color: white;
+  transform: translateX(8px);
+  padding-left: 1.75rem;
+}
+
+.footer__links {
+  margin-bottom: 2rem;
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.footer__copyright {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Book-themed elements */
+.footer__book-icon {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  background: var(--ifm-color-primary-lighter);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z'/%3E%3C/svg%3E");
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'%3E%3Cpath d='M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z'/%3E%3C/svg%3E");
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+/* Newsletter section in footer */
+.footer__newsletter {
+  max-width: 300px;
+  margin: 0 auto 2rem;
+}
+
+.footer__newsletter input {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.footer__newsletter button {
+  background: var(--ifm-color-primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.footer__newsletter button:hover {
+  background: var(--ifm-color-primary-dark);
+}
+
+[data-theme='dark'] .footer__newsletter input {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 996px) {
+  .footer__links {
+    margin-bottom: 2rem;
+  }
+
+  .footer__col {
+    margin-bottom: 2rem;
+  }
+}
+
+/* Additional responsive adjustments */
+@media (max-width: 996px) {
+  .navbar-sidebar__brand {
+    padding: 1rem 0;
+  }
+
+  .hero__title {
+    font-size: 2.5rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero__title {
+    font-size: 2rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.1rem !important;
+  }
+
+  .button--primary,
+  .button--secondary {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer__title {
+    font-size: 1rem;
+  }
+}
+
+/* Better doc content container */
+.docItemContainer {
+  max-width: 100% !important;
+}
+
+/* Custom styling for feature cards */
+.container {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Better button styling */
+.button--primary {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(37, 99, 235, 0.1);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.button--primary:hover {
+  background-color: var(--ifm-color-primary-dark);
+  border-color: var(--ifm-color-primary-dark);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(37, 99, 235, 0.2);
+}
+
+.button--secondary {
+  background-color: var(--ifm-color-primary-lighter);
+  border-color: var(--ifm-color-primary-lighter);
+  color: var(--ifm-color-primary-darkest);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(96, 165, 250, 0.1);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.button--secondary:hover {
+  background-color: var(--ifm-color-primary-light);
+  border-color: var(--ifm-color-primary-light);
+  color: var(--ifm-color-primary-darkest);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(96, 165, 250, 0.2);
+}
+
+/* Outline button variant */
+.button--secondary.button--outline {
+  background-color: transparent;
+  color: var(--ifm-color-primary);
+  border: 2px solid var(--ifm-color-primary);
+}
+
+.button--secondary.button--outline:hover {
+  background-color: var(--ifm-color-primary);
+  color: white;
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(37, 99, 235, 0.2);
+}
+
+[data-theme='dark'] .button--secondary.button--outline {
+  color: var(--ifm-color-primary-light);
+  border: 2px solid var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .button--secondary.button--outline:hover {
+  background-color: var(--ifm-color-primary-light);
+  color: var(--ifm-color-gray-900);
+  border-color: var(--ifm-color-primary-light);
+}
+
+/* Hero section specific styles */
+.hero.hero--primary {
+  background: var(--hero-bg) !important;
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero.hero--primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at top right, rgba(255,255,255,0.1) 0%, transparent 50%),
+              radial-gradient(circle at bottom left, rgba(255,255,255,0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+[data-theme='dark'] .hero.hero--primary {
+  background: var(--hero-bg-dark) !important;
+}
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Hero title styling */
+.hero__title {
+  font-size: 3.5rem !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  margin-bottom: 1rem !important;
+  color: var(--hero-text) !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  background: linear-gradient(135deg, var(--ifm-color-primary) 0%, var(--hero-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme='dark'] .hero__title {
+  color: var(--hero-text-dark) !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Hero subtitle styling */
+.hero__subtitle {
+  font-size: 1.5rem !important;
+  font-weight: 400 !important;
+  margin-bottom: 2rem !important;
+  color: var(--hero-text) !important;
+  opacity: 0.9;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+[data-theme='dark'] .hero__subtitle {
+  color: var(--hero-text-dark) !important;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Enhanced button with additional styles */
+.button--secondary.button--lg {
+  padding: 1rem 2.5rem !important;
+  font-size: 1.125rem !important;
+  font-weight: 600 !important;
+  min-width: 250px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Mobile responsiveness for hero */
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 2.5rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.25rem !important;
+  }
+
+  .button--secondary.button--lg {
+    min-width: 200px;
+    padding: 0.875rem 1.5rem !important;
+    font-size: 1rem !important;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 2rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.125rem !important;
+  }
+
+  .heroBanner {
+    padding: 3rem 1rem !important;
+  }
+}

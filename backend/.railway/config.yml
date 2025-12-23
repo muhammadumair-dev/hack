@@ -1,0 +1,12 @@
+# Railway Configuration
+# This file defines how your app should be deployed on Railway
+
+# Environment variables
+PORT: 8000
+DATABASE_URL: ""
+SECRET_KEY: ""
+DEBUG: "False"
+
+# Build settings
+BUILD_COMMAND: "pip install -r requirements.txt"
+START_COMMAND: "uvicorn main:app --host 0.0.0.0 --port $PORT"
